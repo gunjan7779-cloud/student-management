@@ -195,7 +195,9 @@ function Home() {
         <nav className={`home-nav-links ${menuOpen ? "mobile-open" : ""}`}>
           <Link to="/" className="active-link">Home</Link>
           <Link to="/exams">Exams</Link>
-           
+          <Link to="/my-exams">My Exams</Link>
+          <a href="#about-us">About Us</a>
+          <a href="#faq-section">Help</a>
         </nav>
 
         <div className="navbar-actions">
@@ -293,7 +295,14 @@ function Home() {
       </section>
 
       {/* Features */}
-     
+      <section className="trust-strip">
+        {features.map(feature => (
+          <div className="trust-item" key={feature.title}>
+            <feature.icon size={25} />
+            <div><strong>{feature.title}</strong><span>{feature.description}</span></div>
+          </div>
+        ))}
+      </section>
 
       {/* Search Section */}
       <section className="home-search-section">
@@ -301,8 +310,6 @@ function Home() {
           <h2>Find Your Next Examination</h2>
           <p>Search by technology, category or skill level.</p>
         </div>
-
-        
 
         <form className="home-search-box" onSubmit={e => { e.preventDefault(); scrollToExams(); }}>
           <Search size={20} />
