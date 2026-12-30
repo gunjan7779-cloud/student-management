@@ -125,7 +125,7 @@ function Checkout() {
       const previousOrders = getStorage("shopsphere_orders");
       const purchased = getStorage("shopsphere_purchased");
       const newExamIds = cartExams.map(exam => exam.id);
-
+  
       const updatedPurchased = [...new Set([...purchased, ...newExamIds])];
 
       const order = {

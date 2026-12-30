@@ -8,7 +8,9 @@ import {
 
 import { exams } from "./Home.jsx";
 import "./Home.css";
-import "./MyExams.css";
+import "./MyExams.css"; 
+
+
 
 function MyExams() {
   const navigate = useNavigate();

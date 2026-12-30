@@ -302,6 +302,8 @@ function Home() {
           <p>Search by technology, category or skill level.</p>
         </div>
 
+        
+
         <form className="home-search-box" onSubmit={e => { e.preventDefault(); scrollToExams(); }}>
           <Search size={20} />
 

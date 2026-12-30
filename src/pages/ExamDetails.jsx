@@ -429,7 +429,7 @@ function ExamDetails() {
                   </div>
                   {discount > 0 && <span className="purchase-discount">{discount}% OFF</span>}
                 </>
-              )}
+              )} 
             </div>
 
             <p className="purchase-access-text">
