@@ -159,17 +159,7 @@ function MyExams() {
     return (
       <div className="dashboard-table-wrapper">
         <table className="dashboard-table">
-          <thead>
-            <tr>
-              <th>Exam Name</th>
-              <th>Date</th>
-              <th>Score</th>
-              <th>Percentage</th>
-              <th>Status</th>
-              <th>Action</th>
-            </tr>
-          </thead>
-
+       
           <tbody>
             {resultList.map((result) => (
               <tr key={result.id}>
