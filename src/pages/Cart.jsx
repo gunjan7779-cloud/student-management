@@ -48,14 +48,18 @@ function Cart() {
   }, [cart]);
 
   // Remove Exam
-  function handleRemove(examId) {
-    if(window.confirm("Are you sure you want to clear your cart?")){
-    setCart(previousCart => previousCart.filter(id => id !== examId));
-    setMessage("Examination removed from your cart.");
-    setTimeout(() => setMessage(""), 2500);
+ function handleRemove(examId) {
+  if (!window.confirm("Do you want to remove this exam?")) {
+    return;
   }
 
-  }
+  setCart(previousCart =>
+    previousCart.filter(id => id !== examId)
+  );
+
+  setMessage("Exam removed successfully!");
+  setTimeout(() => setMessage(""), 2500);
+}
 
   // Clear Cart
   function handleClearCart() {
